@@ -27,7 +27,7 @@ Collecting python-dateutil>=2.9.0 (from pandas)
 Collecting charset_normalizer<4,>=2 (from requests)
   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
 Collecting idna<4,>=2.5 (from requests)
-  Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
 Collecting urllib3<3,>=1.26 (from requests)
   Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
 Collecting certifi>=2023.5.7 (from requests)
@@ -44,18 +44,18 @@ Collecting tzdata (from python-dateutil>=2.9.0->pandas)
   Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
 Using cached yfinance-1.8.0-py3-none-any.whl (158 kB)
 Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 139.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 110.0 MB/s  0:00:00
 Using cached numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
 Using cached requests-2.34.2-py3-none-any.whl (73 kB)
 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
-Using cached idna-3.20-py3-none-any.whl (69 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
 Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
 Using cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
 Using cached curl_cffi-0.17.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (14.1 MB)
 Using cached cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
 Downloading lxml-6.2.1-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 228.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 171.7 MB/s  0:00:00
 Using cached peewee-4.5.3-py3-none-any.whl (194 kB)
 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
 Using cached protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
@@ -68,4 +68,4 @@ Using cached pycparser-3.12-py3-none-any.whl (62 kB)
 Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
 Installing collected packages: pytz, websockets, urllib3, tzdata, typing-extensions, soupsieve, pycparser, protobuf, platformdirs, peewee, numpy, lxml, idna, charset_normalizer, certifi, requests, python-dateutil, cffi, beautifulsoup4, pandas, curl_cffi, yfinance
 
-Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 curl_cffi-0.17.0 idna-3.20 lxml-6.2.1 numpy-2.4.6 pandas-3.1.2 peewee-4.5.3 platformdirs-4.14.9 protobuf-7.36.2 pycparser-3.12 python-dateutil-4.0.0 pytz-2026.6 requests-2.34.2 soupsieve-4.1.4 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 websockets-17.4 yfinance-1.8.0
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 curl_cffi-0.17.0 idna-3.21 lxml-6.2.1 numpy-2.4.6 pandas-3.1.2 peewee-4.5.3 platformdirs-4.14.9 protobuf-7.36.2 pycparser-3.12 python-dateutil-4.0.0 pytz-2026.6 requests-2.34.2 soupsieve-4.1.4 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 websockets-17.4 yfinance-1.8.0
