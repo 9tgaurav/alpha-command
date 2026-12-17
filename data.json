@@ -1,7 +1,7 @@
 {
   "meta": {
     "fetch_date": "2026-12-17",
-    "fetch_time": "2026-12-17 15:47 IST",
+    "fetch_time": "2026-12-17 22:02 IST",
     "data_source": "Yahoo Finance (yfinance)",
     "is_live": false,
     "market_close": "15:30 IST",
@@ -22,9 +22,9 @@
     },
     {
       "name": "SENSEX",
-      "value": 83560.72,
-      "chg": 0.03,
-      "color": "green"
+      "value": 83527.41,
+      "chg": -0.01,
+      "color": "red"
     },
     {
       "name": "BANK NIFTY",
@@ -40,8 +40,8 @@
     },
     {
       "name": "INDIA VIX",
-      "value": 14.13,
-      "chg": 3.09,
+      "value": 14.16,
+      "chg": 2.86,
       "color": "gold"
     },
     {
@@ -5706,8 +5706,8 @@
       "stop": null,
       "target": null,
       "rr": null,
-      "vol_today": 280667.0,
-      "avg_vol_20": 537203.3,
+      "vol_today": 272961.0,
+      "avg_vol_20": 536818.0,
       "ohlcv": [
         {
           "d": "2026-09-11",
