@@ -1,7 +1,7 @@
 {
   "meta": {
     "fetch_date": "2026-12-24",
-    "fetch_time": "2026-12-24 16:17 IST",
+    "fetch_time": "2026-12-24 22:45 IST",
     "data_source": "Yahoo Finance (yfinance)",
     "is_live": false,
     "market_close": "15:30 IST",
@@ -24,8 +24,8 @@
     },
     {
       "name": "SENSEX",
-      "value": 82179.2,
-      "chg": -0.95,
+      "value": 82141.19,
+      "chg": -0.99,
       "color": "red"
     },
     {
